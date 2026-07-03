@@ -1,0 +1,33 @@
+{
+  "name": "mobctl",
+  "version": "0.1.0",
+  "description": "LLM-native CLI to drive a physical iPhone over Appium/WebDriverAgent. Compact text UI tree, testID-first targeting, self-healing session, zero dependencies.",
+  "type": "module",
+  "bin": {
+    "mobctl": "mobctl.mjs"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "files": [
+    "mobctl.mjs",
+    "bin/",
+    "scripts/",
+    "mobctl.config.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "appium",
+    "webdriveragent",
+    "xcuitest",
+    "ios",
+    "iphone",
+    "automation",
+    "llm",
+    "agent",
+    "ai",
+    "mobile-testing"
+  ],
+  "license": "MIT"
+}

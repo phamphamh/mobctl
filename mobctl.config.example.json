@@ -1,0 +1,15 @@
+{
+  "appiumUrl": "http://127.0.0.1:4723",
+  "screenshotDir": "./mobctl-artifacts",
+  "capabilities": {
+    "appium:udid": "REPLACE_WITH_YOUR_DEVICE_UDID",
+    "appium:deviceName": "My iPhone",
+    "appium:xcodeOrgId": "REPLACE_WITH_YOUR_10CHAR_TEAM_ID",
+    "appium:updatedWDABundleId": "com.example.WebDriverAgentRunner",
+    "appium:wdaLocalPort": 8101
+  },
+  "app": {
+    "bundleId": "com.example.myapp",
+    "scheme": "myapp"
+  }
+}

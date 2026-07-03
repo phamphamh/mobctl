@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# mobctl launcher — pins a Node >= 20 on PATH (nvm-friendly) then delegates to the driver.
+# Usage: ./bin/mobctl observe   /   ./bin/mobctl tap --id login-button   ...
+set -euo pipefail
+# If you use nvm, uncomment / adjust to force a Node >= 20.19:
+# if [ -d "$HOME/.nvm/versions/node/v22.14.0/bin" ]; then
+#   export PATH="$HOME/.nvm/versions/node/v22.14.0/bin:$PATH"
+# fi
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+exec node "$HERE/mobctl.mjs" "$@"
